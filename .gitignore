@@ -23,3 +23,10 @@
 /app/Config/core.php
 /app/Config/database.php
 /vendors/*
+
+# Prevent committing secrets and local databases
+.env
+*.key
+master.key
+*.pem
+*.db
